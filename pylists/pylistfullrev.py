@@ -40,9 +40,28 @@ fruits[2]  = "grapes"
 print(fruits)
 
 fruits = ["Apple", "Banana", "Orange"]
-
 fruits[1:2] = ["mango","grapes"]
 print(fruits)
+
+numbers = [10, 20, 30, 40, 50]
+numbers[1] = 100
+print(numbers)
+
+
+cars = ["BMW", "Audi", "Benz", "Toyota"]
+cars[1] = "Honda"
+cars[3] = "Tesla"
+print(cars)
+
+
+marks = [50, 60, 70, 80, 90]
+marks[1:3]=[100,200]
+print(marks)
+
+languages = ["Python", "Java", "C++"]
+languages[1:2] = ["html","css"]
+print(languages)
+
 
 
 #practise 
