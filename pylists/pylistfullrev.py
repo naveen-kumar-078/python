@@ -101,3 +101,39 @@ languages.insert(1,"HTML")
 languages.append("css")
 languages.append("sql")
 print(languages)
+
+# Python Lists - Practice 01
+
+# Q1: Create a list
+fruits = ["Apple", "Banana", "Orange"]
+print("Fruits:", fruits)
+
+# Q2: Access list items
+numbers = [10, 20, 30, 40, 50, 60]
+print("Positive indexing:", numbers[2])
+print("Negative indexing:", numbers[-1])
+
+# Q3: Slicing
+print("Slicing:", numbers[1:4])
+
+# Q4: Change list items
+marks = [45, 55, 65, 75, 85]
+marks[1] = 100
+marks[4] = 95
+print("Updated marks:", marks)
+
+# Q5: Add items
+cars = ["BMW", "Audi", "Benz"]
+cars.append("Toyota")
+cars.insert(1, "Honda")
+print("Updated cars:", cars)
+
+# Q6: Extend a list
+languages = ["Python", "Java"]
+languages.append("HTML")
+languages.append("CSS")
+
+new_languages = ["C", "C++"]
+languages.extend(new_languages)
+
+print("Languages:", languages)
