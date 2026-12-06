@@ -137,3 +137,118 @@ new_languages = ["C", "C++"]
 languages.extend(new_languages)
 
 print("Languages:", languages)
+
+
+
+
+fruits = ["Apple", "Mango", "Orange"]
+print(fruits)
+
+
+
+student = ["name",22,87,True]
+print(student)
+
+
+
+numbers = [10, 20, 30, 40, 50, 60]
+print(numbers[0])
+print(numbers[-1])
+print(numbers[1:4])
+if 50 in numbers:
+  print(numbers)
+else:
+  print("no")
+
+
+cars = ["BMW", "Audi", "Toyota", "Benz"]
+cars[1] = "Honda"
+cars[2:4] = ["Tata","Mahindra"]
+print(cars)
+
+
+languages = ["HTML", "CSS"]
+languages.append("Javascript")
+
+languages.insert(1,"Python")
+print(languages)
+extralanguages=["Java","C++"]
+languages.extend(extralanguages)
+print(languages)
+
+
+mobiles = ["Samsung", "iPhone", "Redmi", "OnePlus"]
+print(mobiles)
+mobiles = ["Samsung", "iPhone", "Redmi", "OnePlus"]
+mobiles.remove("Redmi")
+print(mobiles)
+
+
+mobiles = ["Samsung", "iPhone", "Redmi", "OnePlus"]
+mobiles.pop(1)
+
+print(mobiles)
+
+
+
+mobiles = ["Samsung", "iPhone", "Redmi", "OnePlus"]
+del mobiles[0]
+print(mobiles)
+
+mobiles = ["Samsung", "iPhone", "Redmi", "OnePlus"]
+mobiles.clear()
+print(mobiles)
+
+
+
+
+
+fruits = ["Apple", "Banana", "Orange", "Mango", "Grapes"]
+fruits[1:3] = ["Watermelon","Kiwi"]
+print(fruits)
+
+
+
+fruits = ["Apple", "Banana", "Orange", "Mango"]
+fruits.remove("Banana")
+print(fruits)
+
+
+
+
+
+fruits = ["Apple", "Banana", "Orange", "Mango"]
+
+fruits.pop(2)
+print(fruits)
+
+
+
+
+fruits = [1,2,3,4,5]
+
+del fruits
+
+movies = ["asuran","viduthalai","vadachennai","arasan"]
+movies.clear()
+print(movies)
+
+
+
+
+
+
+
+
+
+fruits = ["Apple", "Banana", "Orange"]
+fruits.remove("Orange")
+print(fruits)
+
+cars = ["BMW", "Audi", "Toyota", "Benz"]
+cars.pop(1)
+print(cars)
+
+
+
+
