@@ -22,3 +22,24 @@ thelist = ["apple","orange","bannana","pineapple"]
 thelist.clear()
 print(thelist)
 
+fruits = ["Apple", "Banana", "Orange", "Mango"]
+fruits.remove("Banana")
+print(fruits)
+
+numbers = [10, 20, 30, 40, 50]
+numbers.pop(2)
+print(numbers)
+
+
+colors = ["Red", "Blue", "Green", "Yellow"]
+colors.pop()
+print(colors)
+
+animals = ["Dog", "Cat", "Lion", "Tiger"]
+animals.clear()
+print(animals)
+
+marks = [45, 60, 75, 90, 100]
+marks.pop(0)
+marks.pop(1)
+print(marks)
