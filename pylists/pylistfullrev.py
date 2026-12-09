@@ -252,3 +252,36 @@ print(cars)
 
 
 
+numbers = [45, 12, 89, 23, 5]
+numbers.sort(reverse = True)
+print(numbers)
+
+numbers = [45, 12, 89, 23, 5]
+numbers.sort()
+print(numbers)
+
+
+numbers = [45, 12, 89, 23, 5]
+numbers.reverse()
+print(numbers)
+
+
+shopping = ["Milk", "Eggs", "Rice"]
+brother = shopping.copy()
+brother.append("Chicken")
+print(brother)
+
+
+
+fruits = ["Apple", "Mango", "Orange"]
+new_fruits = fruits.copy()
+print(fruits)
+print(fruits)
+
+
+
+vegetables = ["Carrot", "Tomato", "Onion"]
+newveg = vegetables.copy()
+
+newveg.append("pinapple")
+print(newveg)
