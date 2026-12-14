@@ -324,3 +324,11 @@ print(result)
 
 list1.append(list2)
 print(list1)
+
+
+a = [10, 20]
+b = a.copy()
+b.append(30)
+
+print(a)
+print(b)
