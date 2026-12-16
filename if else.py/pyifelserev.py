@@ -60,3 +60,41 @@ else:
         print("attednce are insufficent")
 
 
+
+marks = 85
+if marks >=90:
+    print("excellent")
+elif marks >=70:
+    print("good")
+elif marks>=50:
+    print("pass")
+else:
+    print("fail")
+
+
+
+number  = 15
+if number >=20:
+    print("high")
+elif number>=10:
+    print("medium")                     
+else:
+    print("low")
+
+
+
+number = -12
+if number >=1:
+     print("postive")
+elif number <0:
+    print("negetive")
+else:
+    print("zero")
+
+     
+
+
+
+
+
+
