@@ -177,4 +177,21 @@ else:
             print("high usage")
         else:
             print("medium usage")
+number = 50
+if number > 25 : print("greater")
 
+age = 22
+if age >=18: print("eligible")
+
+
+marks = 35
+if marks <= 50: print("fail")
+
+
+
+
+age = 16
+print("adult")  if age >=18 else print("minor")
+
+temperatrure = 35
+print("hot") if temperatrure > 30 else print("normal")
