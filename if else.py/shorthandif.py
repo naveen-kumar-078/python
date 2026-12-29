@@ -195,3 +195,58 @@ print("adult")  if age >=18 else print("minor")
 
 temperatrure = 35
 print("hot") if temperatrure > 30 else print("normal")
+
+
+score = 45
+print("pass") if score >= 40 else print(" fail")
+
+temperature = 25
+print(" cold") if temperature < 20 else print("warm")
+
+age = 21
+
+print("can vote") if  age >= 18 else print("cannot vote")
+price1 = 1500
+price2 = 2000
+
+maximumprince  =  price1 if price1 > price2 else price2
+print(maximumprince)
+
+
+temperature = 15
+
+print("hot") if temperature > 30 else print("warm") if temperature > 20 else print("cold")
+
+
+username = ""
+
+display_name = username if username else "Guest"
+print(display_name,"welcome")
+
+
+score = 45
+print("pass") if score >= 40 else print(" fail")
+
+temperature = 25
+print(" cold") if temperature < 20 else print("warm")
+
+age = 21
+
+print("can vote") if  age >= 18 else print("cannot vote")
+price1 = 1500
+price2 = 2000
+
+maximumprince  =  price1 if price1 > price2 else price2
+print(maximumprince)
+
+
+temperature = 15
+
+print("hot") if temperature > 30 else print("warm") if temperature > 20 else print("cold")
+
+
+username = ""
+
+display_name = username if username else "Guest"
+print(display_name,"welcome")
+
