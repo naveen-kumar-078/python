@@ -250,3 +250,23 @@ username = ""
 display_name = username if username else "Guest"
 print(display_name,"welcome")
 
+
+age = 21
+
+if age  >= 18 : print(" eligible to vote")
+
+order_amount = 750
+
+print("free delivary") if order_amount > 500 else print(" delivary charges apply")
+
+marks  = 72
+
+print("pass") if marks  >= 35 else print("fail")
+
+
+monthly_usage = 150
+
+usage  = "high usage"if monthly_usage > 100 else "Normal usage"
+print(usage)
+
+
